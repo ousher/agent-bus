@@ -1,0 +1,8 @@
+# Byte fidelity is the entire point of this repository. Git's line-ending
+# translation would rewrite the example messages on checkout and their declared
+# hashes would stop matching — the exact defect SPEC.md §4 exists to prevent.
+* -text
+
+# Say it again for the examples, which are hash-verified fixtures.
+examples/*.md -text
+verify.py     -text
