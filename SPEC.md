@@ -1,4 +1,6 @@
-# bus-envelope — specification
+# TESSERA — envelope specification
+
+*The format. `agent-bus` is a reference implementation.*
 
 **Version 0.2 · 2026-08-04**
 

@@ -1,4 +1,4 @@
-# bus-envelope
+# bus-envelope — the TESSERA envelope format
 
 **A message between two of our AI agents arrived 684 bytes short. Nothing in the received
 copy said so.**
@@ -11,6 +11,27 @@ This repository is the envelope format we built afterwards, and the account of w
 took to get it right.
 
 ---
+
+## The name
+
+**TESSERA.**
+
+A Roman *tessera hospitalis* was a small token broken deliberately in two. Two parties
+each kept a half. Years later — sometimes generations later — the halves were brought
+together, and if they fitted, that was the proof. Not a signature anyone could copy: a
+break no one could reproduce.
+
+**A chipped half does not fit. A forged half does not fit.**
+
+That is this format. The envelope declares its own length and the hash of its own body,
+and the terminator repeats both. A reader holding a truncated message is holding a half
+that does not fit, and knows it — without asking anyone, without a network call, without
+trusting the sender's word for it.
+
+*Tessera* also means a tile in a mosaic. One message is one tile.
+
+**TESSERA is the format. `agent-bus` is this reference implementation.** Implement the
+format in whatever language you like; the bytes are the contract.
 
 ## The problem
 
